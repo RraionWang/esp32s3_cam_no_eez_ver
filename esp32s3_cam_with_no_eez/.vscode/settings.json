@@ -1,0 +1,21 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "C:\\Users\\15768\\esp\\v5.5\\esp-idf",
+  "idf.pythonInstallPath": "C:\\Users\\15768\\.espressif\\tools\\idf-python\\3.11.2\\python.exe",
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+  "idf.toolsPathWin": "C:\\Users\\15768\\.espressif",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s3"
+  },
+  "clangd.path": "C:\\Users\\15768\\.espressif\\tools\\esp-clang\\esp-19.1.2_20250312\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=c:\\Users\\15768\\Desktop\\esp32s3_cam_noeez_ver\\esp32s3_cam_with_no_eez\\build"
+  ],
+  "idf.portWin": "COM52",
+  "idf.flashType": "UART",
+  "idf.currentSetup": "C:\\Users\\15768\\esp\\v5.5\\esp-idf"
+}
